@@ -1,6 +1,6 @@
-Home Page
+## Home Page
 ![homepage](https://raw.githubusercontent.com/jrchew15/word-whys/main/documentation-images/wireframes/homepage.png)
-Word-gon Splash Page
+## Word-gon Splash Page
 ![puzzlesplash](https://raw.githubusercontent.com/jrchew15/word-whys/main/documentation-images/wireframes/puzzlesplash.png)
-Word-gon Content
+## Word-gon Content
 ![puzzlecontent](https://raw.githubusercontent.com/jrchew15/word-whys/main/documentation-images/wireframes/puzzlecontent.png)
