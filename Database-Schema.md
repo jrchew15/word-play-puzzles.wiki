@@ -2,6 +2,7 @@
 
  ** Users Table **
 | Column          | Data Types | Details       |
+| --------------- | ---------- | ------------- |
 | id              | integer    | primary key   |
 | email           | string     | not null      |
 | name            | string     | not null      |
