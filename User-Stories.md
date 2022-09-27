@@ -21,6 +21,9 @@
 ### Log Out
 * As a logged in user, I want to log out via an easily accessible button in the navbar
 
+### User settings
+* As a logged in user, I want to update my user info and theme via a button in the navbar
+
 ## Word-gon Puzzles
 ### Create A Word-Gon
 * As a logged in user, I want to be directed to a create puzzle form from the home page
