@@ -19,7 +19,6 @@
 | letters      | string     | length: 9   | 
 | num_attempts | integer    | not null    |
 | puzzle_day   | date       |             |
-*user_id references users table
 
 ### WordgonSessions Table 
 | Column       | Data Types | Details     |
@@ -29,8 +28,6 @@
 | user_id     | integer    | foreign key |
 | guesses      | string     |       |
 | num_guesses       | integer     |             |
-*puzzle_id references wordgons table
-*user_id references users table
 
 ### Comments Table 
 | Column       | Data Types | Details     |
@@ -41,6 +38,3 @@
 | body         | string     | not null    |
 | reply_to     | integer    | foreign key |
 | created_at   | date       |             |
-*puzzle_id references puzzles table
-*user_id references users table
-*reply_to references comments table
