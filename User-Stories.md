@@ -31,7 +31,7 @@
   * to preview how the puzzle would appear once created
   * to test the puzzle before submitting
 
-### View and attempt a puzzle
+### Puzzle Sessions
 * As an unregistered user, I want to be able to access the puzzle of the day
 * As a logged in user, I want to be able to access past puzzles and user-created puzzles
 * When viewing a puzzle, 
