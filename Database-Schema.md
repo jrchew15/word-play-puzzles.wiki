@@ -13,6 +13,7 @@
 
  ** Wordgons Table **
 | Column       | Data Types | Details     |
+| ------------ | ---------- | ----------- |
 | id           | integer    | primary key |
 | user_id      | integer    | foreign key |
 | letters      | string     | length: 9   | 
@@ -22,6 +23,7 @@
 
 ** WordgonSessions Table **
 | Column       | Data Types | Details     |
+| --------- | -------- | ------- |
 | id           | integer    | primary key |
 | puzzle_id | integer    | foreign key |
 | user_id     | integer    | foreign key |
@@ -32,6 +34,7 @@
 
 ** Comments Table **
 | Column       | Data Types | Details     |
+| ------ | ------ | ------ |
 | id           | integer    | primary key |
 | puzzle_id | integer    | foreign key |
 | user_id     | integer    | foreign key |
