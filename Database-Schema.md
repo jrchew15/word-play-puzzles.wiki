@@ -11,7 +11,7 @@
 | theme           | string     | light or dark |
 | created_at      | date       | not null      |
 
- ** Wordgons Table **
+### Wordgons Table
 | Column       | Data Types | Details     |
 | ------------ | ---------- | ----------- |
 | id           | integer    | primary key |
@@ -21,7 +21,7 @@
 | puzzle_day   | date       |             |
 *user_id references users table
 
-** WordgonSessions Table **
+### WordgonSessions Table 
 | Column       | Data Types | Details     |
 | --------- | -------- | ------- |
 | id           | integer    | primary key |
@@ -32,7 +32,7 @@
 *puzzle_id references wordgons table
 *user_id references users table
 
-** Comments Table **
+### Comments Table 
 | Column       | Data Types | Details     |
 | ------ | ------ | ------ |
 | id           | integer    | primary key |
