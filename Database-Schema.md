@@ -5,7 +5,7 @@
 | --------------- | ---------- | ------------- |
 | id              | integer    | primary key   |
 | email           | string     | not null      |
-| name            | string     | not null      |
+| username        | string     | not null      |
 | hashed_password | string     | not null      |
 | profile_picture | string     | image url     |
 | theme           | string     | light or dark |
