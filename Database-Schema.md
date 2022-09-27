@@ -1,6 +1,6 @@
 ![schema](https://raw.githubusercontent.com/jrchew15/word-whys/main/documentation-images/wordwhysdb.png)
 
- ** Users Table **
+###Users Table
 | Column          | Data Types | Details       |
 | --------------- | ---------- | ------------- |
 | id              | integer    | primary key   |
