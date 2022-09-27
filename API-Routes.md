@@ -254,12 +254,41 @@
 * Body:
 ```json
 {
-  "id": 1,
-  "userId": 1,
-  "puzzleId": 1,
-  "guesses": "comma,separated,guesses",
-  "num_guesses": 3,
-  "completed": false
+  "sessions": [
+    {
+      "id": 1,
+      "userId": 1,
+      "puzzleId": 1,
+      "guesses": "comma,separated,guesses",
+      "num_guesses": 3,
+      "completed": false
+    }
+  ]
+}
+```
+
+### Get the open sessions of the current user
+#### Request
+* Require Authentication: True
+* URL: https://word-whys.herokuapp.com/api/word-gon-session/current
+* Method: GET
+* Headers: None
+* Body: None
+
+#### Successful Response
+* Status Code: 200
+* Headers: Content-type: application/json
+* Body:
+```json
+{
+  {
+    "id": 1,
+    "userId": 1,
+    "puzzleId": 1,
+    "guesses": "comma,separated,guesses",
+    "num_guesses": 3,
+    "completed": false
+  }
 }
 ```
 
