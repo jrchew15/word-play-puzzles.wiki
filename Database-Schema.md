@@ -28,6 +28,7 @@
 | user_id     | integer    | foreign key |
 | guesses      | string     |       |
 | num_guesses       | integer     |             |
+| completed | boolean |     |
 
 ### Comments Table 
 | Column       | Data Types | Details     |
