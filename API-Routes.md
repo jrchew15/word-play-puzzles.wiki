@@ -10,11 +10,11 @@
 * Body: 
 ```json
 {
-  email: 'email@address.com',
-  username: 'AnyUniqueString',
-  password: 'unhashed-password',
-  profile_picture: 'image_url.png',
-  theme: 'light' or 'dark',
+  'email': 'email@address.com',
+  'username': 'AnyUniqueString',
+  'password': 'unhashed-password',
+  'profile_picture': 'image_url.png',
+  'theme': 'light' or 'dark',
 }
 ```
 #### Response
@@ -23,12 +23,12 @@
 * Body: 
 ```json
 {
-  id: 1,
-  email: 'email@address.com',
-  username: 'AnyUniqueString',
-  password: 'unhashed-password',
-  profile_picture: 'image_url.png',
-  theme: 'light' or 'dark',
-  created_at: '12-25-2022 00:00:00 GMT'
+  'id': 1,
+  'email': 'email@address.com',
+  'username': 'AnyUniqueString',
+  'password': 'unhashed-password',
+  'profile_picture': 'image_url.png',
+  'theme': 'light' or 'dark',
+  'created_at': '12-25-2022 00:00:00 GMT'
 }
 ```
