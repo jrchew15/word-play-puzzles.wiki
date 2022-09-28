@@ -98,7 +98,8 @@
   "email": "email@address.com",
   "username": "AnyUniqueString",
   "profilePicture": "image_url.png",
-  "createdAt": "12-25-2022 00:00:00 GMT"
+  "createdAt": "12-25-2022 00:00:00 GMT",
+  "totalPuzzlesSolved": 4
 }
 ```
 
