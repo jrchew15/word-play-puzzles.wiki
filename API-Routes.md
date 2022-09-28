@@ -174,7 +174,8 @@
   "letters": "abcdefghijkl",
   "shape": "square or trapezoid or pentagon",
   "num_attempts": 6,
-  "puzzle_day": "null or DD-MM-YYYY"
+  "puzzle_day": "null or DD-MM-YYYY",
+  "user": {"userObj"}
 }
 ```
 
