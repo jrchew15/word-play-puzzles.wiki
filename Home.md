@@ -1,4 +1,4 @@
-Welcome to the word-whys wiki!
+Welcome to the Word Play Wiki. You can find the application at https://word-play-puzzles.herokuapp.com
 
 Contents:
 * [Features List](https://github.com/jrchew15/word-whys/wiki/Features-List)
