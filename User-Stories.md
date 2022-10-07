@@ -25,12 +25,6 @@
 * As a logged in user, I want to update my user info and theme via a button in the navbar
 
 ## Word-gon Puzzles
-### Create A Word-Gon
-* As a logged in user, I want to be directed to a create puzzle form from the home page
-* On the create puzzle form, I want
-  * to preview how the puzzle would appear once created
-  * to test the puzzle before submitting
-
 ### Puzzle Sessions
 * As an unregistered user, I want to be able to access the puzzle of the day
 * As a logged in user, I want to be able to access past puzzles and user-created puzzles
