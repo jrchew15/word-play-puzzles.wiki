@@ -39,6 +39,7 @@
 {
   "errors":["Username is required","Invalid email address","Username already exists","Email already exists"]
 }
+```
 
 ### Log In
 #### Request
