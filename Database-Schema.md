@@ -1,4 +1,4 @@
-![schema](https://raw.githubusercontent.com/jrchew15/word-whys/main/documentation-images/wordwhysdb.png)
+![schema](https://raw.githubusercontent.com/jrchew15/word-play-puzzles/main/documentation-images/db-schema.png)
 
 ### Users Table
 | Column          | Data Types | Details       |
@@ -17,6 +17,7 @@
 | id           | integer    | primary key |
 | user_id      | integer    | foreign key |
 | letters      | string     | length: 9   | 
+| shape        | string     | enumerated  |
 | num_attempts | integer    | not null    |
 | puzzle_day   | date       |             |
 
@@ -29,6 +30,8 @@
 | guesses      | string     |       |
 | num_guesses       | integer     |             |
 | completed | boolean |     |
+| created_at | datetime | |
+| updated_at | datetime | |
 
 ### Comments Table 
 | Column       | Data Types | Details     |
@@ -38,4 +41,5 @@
 | user_id     | integer    | foreign key |
 | body         | string     | not null    |
 | reply_to     | integer    | foreign key |
-| created_at   | date       |             |
+| created_at   | datetime   |             |
+| updated_at   | datetime  | |
