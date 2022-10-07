@@ -4,7 +4,7 @@
 ### Sign Up
 #### Request
 * Require Authentication: False
-* URL: https://word-whys.herokuapp.com/api/users
+* URL: https://word-play-puzzles.herokuapp.com/api/users
 * Method: POST
 * Headers: Content-type: application/json
 * Body:
@@ -31,11 +31,19 @@
   "createdAt": "12-25-2022 00:00:00 GMT"
 }
 ```
+#### Error Response
+* Status Code: 401
+* Headers: Content-type: application/json
+* Body:
+```json
+{
+  "errors":["Username is required","Invalid email address","Username already exists","Email already exists"]
+}
 
 ### Log In
 #### Request
 * Require Authentication: False
-* URL: https://word-whys.herokuapp.com/api/session
+* URL: https://word-play-puzzles.herokuapp.com/api/session
 * Method: POST
 * Headers: Content-type: application/json
 * Body:
@@ -60,11 +68,20 @@
   "openSessions": [ {"SessionObject1"}, {"SessionObject2"} ]
 }
 ```
+#### Error Response
+* Status Code: 401
+* Headers: Content-type: application/json
+* Body:
+```json
+{
+  "errors":["Could not find user with provided credentials."]
+}
+```
 
 ### Log Out
 #### Request
 * Require Authentication: True
-* URL: https://word-whys.herokuapp.com/api/session
+* URL: https://word-play-puzzles.herokuapp.com/api/session
 * Method: DELETE
 * Headers: None
 * Body: None
@@ -83,7 +100,7 @@
 ### Get Details of a User by User ID
 #### Request
 * Require Authentication: True
-* URL: https://word-whys.herokuapp.com/api/users/:userId
+* URL: https://word-play-puzzles.herokuapp.com/api/users/:userId
 * Method: GET
 * Headers: None
 * Body: None
@@ -102,11 +119,20 @@
   "totalPuzzlesSolved": 4
 }
 ```
+#### Error Response
+* Status Code: 404
+* Headers: Content-type: application/json
+* Body:
+```json
+{
+  "errors":["Could not find user"]
+}
+```
 
 ### Update User Information
 #### Request
 * Require Authentication: True
-* URL: https://word-whys.herokuapp.com/api/user/:userId
+* URL: https://word-play-puzzles.herokuapp.com/api/user/:userId
 * Method: PUT
 * Headers: Content-type: application/json
 * Body:
@@ -131,26 +157,13 @@
   "createdAt": "12-25-2022 00:00:00 GMT"
 }
 ```
-
-### Update Color Theme
-#### Request
-* Require Authentication: True
-* URL: https://word-whys.herokuapp.com/api/user/:userId/theme
-* Method: PUT
+#### Error Response
+* Status Code: 401
 * Headers: Content-type: application/json
 * Body:
 ```json
 {
-  "theme": "light or dark"
-}
-```
-#### Successful Response
-* Status Code: 201
-* Headers: Content-type: application/json
-* Body:
-```json
-{
-  "theme": "light or dark"
+  "errors":["Username is required","Invalid email address","Username already exists","Email already exists"]
 }
 ```
 
@@ -158,7 +171,7 @@
 ### Get Word-Gon Puzzle Details
 #### Request
 * Require Authentication: False
-* URL: https://word-whys.herokuapp.com/api/word-gon/:wordGonId
+* URL: https://word-play-puzzles.herokuapp.com/api/word-gon/:wordGonId
 * Method: GET
 * Headers: None
 * Body: None
@@ -178,37 +191,13 @@
   "user": {"userObj"}
 }
 ```
-
-### Create Word-Gon Puzzle of the Day (developer only)
-#### Request
-* Require Authentication: True
-* URL: https://word-whys.herokuapp.com/api/word-gon
-* Method: POST
-* Headers: Content-Type: application/json
-* Body:
-```json
-{
-  "userId": 1,
-  "letters": "abcdefghijkl",
-  "shape": "square or trapezoid or pentagon",
-  "num_attempts": 6,
-  "puzzle_day": "DD-MM-YYY",
-  "secret": "()"
-}
-```
-
-#### Successful Response
-* Status Code: 201
+#### Error Response
+* Status Code: 404
 * Headers: Content-type: application/json
 * Body:
 ```json
 {
-  "id": 1,
-  "userId": 1,
-  "letters": "abcdefghijkl",
-  "shape": "square or trapezoid or pentagon",
-  "num_attempts": 6,
-  "puzzle_day": "DD-MM-YYY"
+  "errors":["Puzzle not found"]
 }
 ```
 
@@ -216,7 +205,7 @@
 ### Start a Word-Gon Puzzle
 #### Request
 * Require Authentication: True
-* URL: https://word-whys.herokuapp.com/api/word-gon-session
+* URL: https://word-play-puzzles.herokuapp.com/api/wordgons/:wordgonId/sessions
 * Method: POST
 * Headers: Content-Type: application/json
 * Body:
@@ -241,38 +230,20 @@
   "completed": false
 }
 ```
-
-### Get a Session's Details
-#### Request
-* Require Authentication: True
-* URL: https://word-whys.herokuapp.com/api/word-gon-session/:wordGonSessionId
-* Method: GET
-* Headers: None
-* Body: None
-
-#### Successful Response
-* Status Code: 201
+#### Error Response
+* Status Code: 404
 * Headers: Content-type: application/json
 * Body:
 ```json
 {
-  "sessions": [
-    {
-      "id": 1,
-      "userId": 1,
-      "puzzleId": 1,
-      "guesses": "comma,separated,guesses",
-      "num_guesses": 3,
-      "completed": false
-    }
-  ]
+  "errors":["Could not find puzzle"]
 }
 ```
 
 ### Get the open sessions of the current user
 #### Request
 * Require Authentication: True
-* URL: https://word-whys.herokuapp.com/api/word-gon-session/current
+* URL: https://word-play-puzzles.herokuapp.com/api/word-gon-session/current
 * Method: GET
 * Headers: None
 * Body: None
@@ -297,7 +268,7 @@
 ### Update guesses on a session
 #### Request
 * Require Authentication: True
-* URL: https://word-whys.herokuapp.com/api/word-gon-session/:wordGonSessionId
+* URL: https://word-play-puzzles.herokuapp.com/api/word-gon-session/:wordGonSessionId
 * Method: PUT
 * Headers: Content-type: application/json
 * Body:
@@ -327,7 +298,7 @@
 ### Delete a session
 #### Request
 * Require Authentication: True
-* URL: https://word-whys.herokuapp.com/api/word-gon-session/:wordGonSessionId
+* URL: https://word-play-puzzles.herokuapp.com/api/word-gon-session/:wordGonSessionId
 * Method: DELETE
 * Headers: None
 * Body: None
@@ -347,7 +318,7 @@
 ### Get comments by puzzle ID
 #### Request
 * Require Authentication: True
-* URL: https://word-whys.herokuapp.com/api/word-gon/:wordGonId/comments
+* URL: https://word-play-puzzles.herokuapp.com/api/word-gon/:wordGonId/comments
 * Method: GET
 * Headers: None
 * Body: None
@@ -388,11 +359,20 @@
     ]
 }
 ```
+#### Error Response
+* Status Code: 404
+* Headers: Content-type: application/json
+* Body:
+```json
+{
+  "errors":["Could not find puzzle"]
+}
+```
 
 ### Write a comment/reply
 #### Request
 * Require Authentication: True
-* URL: https://word-whys.herokuapp.com/api/word-gon/:wordGonId/comments
+* URL: https://word-play-puzzles.herokuapp.com/api/word-gon/:wordGonId/comments
 * Method: POST
 * Headers: Content-Type: application/json
 * Body:
@@ -422,17 +402,35 @@
     }
 }
 ```
+#### Error Response
+* Status Code: 404
+* Headers: Content-type: application/json
+* Body:
+```json
+{
+  "errors":["Could not find puzzle"]
+}
+```
 
 ### Edit a comment
 #### Request
 * Require Authentication: True
-* URL: https://word-whys.herokuapp.com/api/comments/:commentId
+* URL: https://word-play-puzzles.herokuapp.com/api/comments/:commentId
 * Method: PUT
 * Headers: Content-Type: application/json
 * Body:
 ```json
 {
     "body": "editted string"
+}
+```
+#### Error Response
+* Status Code: 404
+* Headers: Content-type: application/json
+* Body:
+```json
+{
+  "errors":["Could not find comment"]
 }
 ```
 
@@ -459,7 +457,7 @@
 ### Delete a comment
 #### Request
 * Require Authentication: True
-* URL: https://word-whys.herokuapp.com/api/comments/:commentId
+* URL: https://word-play-puzzles.herokuapp.com/api/comments/:commentId
 * Method: DELETE
 * Headers: None
 * Body: None
@@ -473,3 +471,42 @@
     "message": "Successfully deleted",
     "status": 201
 }
+```
+#### Error Response
+* Status Code: 404
+* Headers: Content-type: application/json
+* Body:
+```json
+{
+  "errors":["Could not find comment"]
+}
+```
+
+## Words
+### Check Word Validity
+#### Request
+* Require Authentication: False
+* URL: https://word-play-puzzles.herokuapp.com/api/words/:word
+* Method: GET
+* Headers: None
+* Body: None
+
+#### Successful Response
+* Status Code: 200
+* Headers: Content-type: application/json
+* Body:
+```json
+{
+  "word":"apple",
+}
+```
+
+#### Error Response
+* Status Code: 404
+* Headers: Content-type: application/json
+* Body:
+```json
+{
+  "errors":["Word not found"]
+}
+```
